@@ -1,0 +1,19 @@
+[package]
+name = "seren"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+directories = "6.0.0"
+eframe = "0.38.1"
+egui_webview = { version = "0.3.0", default-features = false, features = ["cef"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.27"
+tokio = { version = "1.55.1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+url = "2.5.9"
+uuid = { version = "1.30.0", features = ["v4", "serde"] }
